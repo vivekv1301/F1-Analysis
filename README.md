@@ -10,8 +10,8 @@ and seasonal trends.
 ## Files
 
 -   **F1.pbix** -- Power BI dashboard file.
--   **Dataset** -- Formula 1 dataset sourced from Kaggle: *Formula 1
-    World Championship 1950-2020*.
+-   **Dataset** -- Formula 1 dataset sourced from Kaggle: [*Formula 1
+    World Championship 1950-2020*](https://www.kaggle.com/datasets/rohanrao/formula-1-world-championship-1950-2020).
 
 ## Features
 
