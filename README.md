@@ -1,4 +1,4 @@
-# Formula 1 Power BI Dashboard (1950--2020)
+# Formula 1 Power BI Dashboard (1950-2020)
 
 ## Overview
 
@@ -9,9 +9,9 @@ and seasonal trends.
 
 ## Files
 
--   **F1-final.pbix** -- Power BI dashboard file.
+-   **F1.pbix** -- Power BI dashboard file.
 -   **Dataset** -- Formula 1 dataset sourced from Kaggle: *Formula 1
-    World Championship 1950--2020*.
+    World Championship 1950-2020*.
 
 ## Features
 
@@ -22,7 +22,7 @@ and seasonal trends.
 
 ## How to Use
 
-1.  Download the `F1-final.pbix` file.
+1.  Download the `F1.pbix` file.
 2.  Open it in Power BI Desktop.
 3.  Ensure dataset paths are correctly set (update via Power BI's data
     source settings if needed).
